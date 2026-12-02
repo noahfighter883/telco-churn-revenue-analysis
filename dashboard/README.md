@@ -17,10 +17,6 @@ Two more analyses exist in the SQL pipeline but aren't charted here (they're tab
 - **Significance checks** — are the churn gaps for electronic check and fiber optic real, or could they be noise? (`significance_checks.csv`)
 - **Retention ROI scenario** — what would it cost to run a retention campaign on the top segment, and at what point does it pay for itself? (`retention_roi_scenario.csv`)
 
-## Building the Tableau Public version
-
-Tableau Public only supports authoring in the desktop app — there's no web-based builder — so this part has to be done by hand. Install [Tableau Public Desktop](https://public.tableau.com/en-us/s/download) (free), then:
-
 
 
 ![dashboard](dashboard-screenshot.png)
